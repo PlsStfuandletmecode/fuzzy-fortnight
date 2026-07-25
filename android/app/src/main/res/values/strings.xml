@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Nimbus Rainmaker</string>
+    <string name="title_activity_main">Nimbus Rainmaker</string>
+    <string name="package_name">com.nimbus.rainmaker</string>
+    <string name="custom_url_scheme">com.nimbus.rainmaker</string>
+</resources>

@@ -1,0 +1,21 @@
+{
+    "appName": "Nimbus Rainmaker",
+    "appId": "com.nimbus.rainmaker",
+    "webDir": "dist",
+    "bundledWebRuntime": false,
+    "android": {
+        "minSdkVersion": 22,
+        "targetSdkVersion": 34,
+        "allowAudioVibration": true,
+        "backgroundColor": "#87CEEB"
+    },
+    "ios": {
+        "minimumVersion": "12.0",
+        "supportsTablet": true
+    },
+    "plugins": {
+        "Haptics": {
+            "enable": true
+        }
+    }
+}
