@@ -1,0 +1,6 @@
+{
+    "appName": "Nimbus Rainmaker",
+    "appId": "com.nimbus.rainmaker",
+    "webDir": "dist",
+    "android": { "minSdkVersion": 22, "backgroundColor": "#87CEEB" }
+}
